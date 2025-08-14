@@ -1,13 +1,17 @@
-The Agon Light Tile Engine operates on tiles that are 8x8 pixels stored in RGBA2222 format (technically ABGR2222 format). While there are many different ways that these tiles could be created, the Agon Light Tile Editor uses a proprietary file format for loading and saving tiles. This format uses the ".TILE" file extension.
+The Agon Light Tile Engine operates on tiles that are 8x8 pixels stored in RGBA2222 format (technically ABGR2222 format). 
+
+While there are many different ways that these tiles could be created, the Agon Light Tile Editor uses a proprietary file format for loading and saving tiles. 
+
+This format uses the ".TILE" file extension.
 
 ## Header
 
-The .TILE file format requires four header bytes. These are:
+The .TILE file format requires a four byte header:
 
 - Byte 0: Version - should be set to 1.
-- Byte 1: Currently undefined.
-- Byte 2: Currently undefined.
-- Byte 3: Currently undefined.
+- Byte 1: Currently undefined - should be set to 0.
+- Byte 2: Currently undefined - should be set to 0.
+- Byte 3: Currently undefined - should be set to 0.
 
 ## Tile Data
 

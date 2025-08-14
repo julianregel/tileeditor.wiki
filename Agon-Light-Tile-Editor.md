@@ -17,7 +17,7 @@ The Tile Editor starts by positioning the cursor in the top left of the Pixel Ed
 
 ## Painting Pixels
 
-To paint a pixel, move the cursor to the desired position using the arrow keys and press the ENTER key. The pixel will be drawn using the currently selected colour. This is shown in the top-left of the four smaller windows to the right of the Pixel Editor window.
+To paint a pixel, move the cursor to the desired position using the arrow keys and press the ENTER key. The pixel will be drawn using the currently selected colour. The currently selected colour is shown in the top-left of the four smaller windows to the right of the Pixel Editor window.
 
 ## Selecting Colours
 

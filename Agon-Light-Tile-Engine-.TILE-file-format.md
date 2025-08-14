@@ -11,6 +11,8 @@ The .TILE file format requires four header bytes. These are:
 
 ## Tile Data
 
+As detailed above in the header section, the current version of the TILE file format is 1. This version is currently capable of supporting a single tile per file.
+
 Following the header, the rest of the file comprises of 64 bytes (one byte per pixel) representing each pixel in the tile, reading from the top left to the bottom right as shown below:
 
 ```

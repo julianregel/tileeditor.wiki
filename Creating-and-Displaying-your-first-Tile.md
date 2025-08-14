@@ -2,7 +2,9 @@ This short tutorial will step you through creating your first tile and writing a
 
 # Step 1: Create a Tile
 
-Follow the [steps](https://github.com/julianregel/tileeditor/wiki/Agon-Light-Tile-Editor) to create your first tile. Save the file as "TILE1.TILE".
+Follow the [steps](https://github.com/julianregel/tileeditor/wiki/Agon-Light-Tile-Editor) to create your first tile. 
+
+Save the file as "TILE1.TILE".
 
 # Step 2: Load the Tile into your program
 

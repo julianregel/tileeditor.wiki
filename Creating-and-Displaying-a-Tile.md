@@ -8,7 +8,7 @@ Save the file as "TILE1.TILE".
 
 # Step 2: Load the Tile into your program
 
-The following BASIC code will load a .TILE file from the SD card, upload the data to the VDP and display the tile on screen. The program is available to download from this repo as LOADTILES1.BAS.
+The following BASIC code will load a .TILE file from the SD card, upload the data to the VDP and display the tile on screen. The program is available to download from this repo as LOADTILE1.BAS.
 
 ```
 10 REM UNLOCK THE TILE ENGINE FEATURE FLAG

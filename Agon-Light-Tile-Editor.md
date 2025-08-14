@@ -30,6 +30,6 @@ To save the tile, press the "S" key and enter the name of the file. It is sugges
 
 To load a previously saved file, press the "L" key and enter the name of the file.
 
-## Quiting
+## Quitting
 
 To exit the program back to the MOS, press the "Q" key.

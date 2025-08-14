@@ -6,6 +6,11 @@ To use the Tile Editor, copy the TILEEDITOR.BAS file to the Agon Light's SD card
 CHAIN "TILEEDITOR.BAS"
 ```
 
+The following screen should load:
+
+<img width="1282" height="992" alt="Agon Light Tile Editor" src="https://github.com/user-attachments/assets/e4f98123-ea97-470a-920b-9074739626ee" />
+
+
 # Usage
 
 The Tile Editor starts by positioning the cursor in the top left of the Pixel Editor window. The grey checkerboard background is used to show pixels that the Tile Engine will treat as transparent. The cursor can be moved up/down/left/right using the keyboard arrow keys.
@@ -23,6 +28,8 @@ To specify a transparent pixel, press the "T" key.
 ## Tile Previews
 
 An actual size representation of the edited tile will be shown in the top-right window. The bottom-left window will show four of the tile next to each other, allowing the user to see how the tile works in a repeated pattern. The bottom-right window also shows four copies of the tile next to each other, but with the horizontal and vertical flip bits enabled.
+
+The preview windows default to using black as the transparent colour. If your graphic makes actual use of black and you need to differentiate between black and transparent, pressing the "B" key will cycle through three other colours (yellow, magenta and grey) that represent transparent pixels.
 
 ## Saving and Loading
 
